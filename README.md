@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](#requirements)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![CI](https://github.com/Chaoul47/Sonic-cypher/actions/workflows/ci.yml/badge.svg)](https://github.com/Chaoul47/Sonic-cypher/actions/workflows/ci.yml)
+[![CI](https://github.com/Chaoul47/SonicCipher/actions/workflows/ci.yml/badge.svg)](https://github.com/Chaoul47/SonicCipher/actions/workflows/ci.yml)
 
 Sonic Cipher hides encrypted messages inside WAV audio files using LSB steganography.
 You can run it as a Tkinter desktop app or as a Flask web app.
